@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "dev.nitron.brushstroke.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  },
+  "client": [
+    "client.DrawContextMixin"
+  ]
+}

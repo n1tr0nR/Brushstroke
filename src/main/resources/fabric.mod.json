@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "brushstroke",
+	"version": "${version}",
+	"name": "Brushstroke",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Nitron"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/brushstroke/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.nitron.brushstroke.Brushstroke"
+		],
+		"client": [
+			"dev.nitron.brushstroke.client.BrushstrokeClient"
+		],
+		"fabric-datagen": [
+			"dev.nitron.brushstroke.BrushstrokeDataGenerator"
+		]
+	},
+	"mixins": [
+		"brushstroke.mixins.json"
+	],
+	"accessWidener" : "brushstroke.accesswidener",
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
